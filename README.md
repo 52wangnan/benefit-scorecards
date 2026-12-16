@@ -12,13 +12,19 @@ their expected benefit from a treatment. The code:
 2. learns the integer points by coordinate search with a swap step, under a sparsity limit *k*, a point bound *W*
    and at most one cut-off per covariate, with either a squared-error objective on the doubly robust scores or the
    exact area under the uplift curve (both evaluated from band counts in *O*(*n* + *kW*) time);
-3. applies a budget rule that treats whole score bands from the top and draws lots in the boundary band;
+3. applies a budget rule that treats whole score levels from the top and uses a lottery within the boundary level;
 4. estimates a benefit table on held-out data: the effect in each score band with Bonferroni simultaneous
-   confidence intervals and an isotonic version;
+   confidence intervals, an isotonic version and the cumulative gain of each budget;
 5. compares the cards on nine tasks with nine alternatives (a rounded lasso card, a risk card fitted to the
    untreated outcome, a lasso on the doubly robust scores, a depth-3 tree, T-, X- and DR-learners with gradient
    boosting, a causal forest and random targeting) and with two risk-augmented cards, and reproduces every table and
-   figure of the manuscript.
+   figure of the manuscript;
+6. re-checks a card revised by hand (Hillstrom-W: the rural criterion removed and the spending cut-off rounded to
+   USD 100) on the same test samples.
+
+**Method names.** The card learned with the uplift-curve area objective is called BSC-Area in the manuscript and
+`BSC-Qini` in the code and in `results/` (`BSC-Qini+Risk` for BSC-Area+Risk); `IntCard-RoundLasso` is RoundLasso.
+`make_tables.py` prints the manuscript names.
 
 ## Files
 
@@ -32,12 +38,16 @@ their expected benefit from a treatment. The code:
 | `code/run_riskaug.py` | risk-augmented benefit scorecards (+Risk) |
 | `code/run_coverage.py` | coverage of the benefit-table intervals over 100 semi-synthetic replications |
 | `code/run_extra.py` | sensitivity to *k* and *W* (`--mode sens`) and decision stability (`--mode stab`) |
+| `code/run_revision.py` | expert revision of the Hillstrom-W cards, re-checked on the test samples |
 | `code/make_tables.py` | builds all LaTeX tables, the figures and the quoted numbers from `results/` |
 | `mimic/` | MIMIC-IV database build (`build_db.py`, `safe.py`) and the ICU cohort (`cohort_ppi.py`) |
 | `results/` | aggregate results of every run (metrics, fitted cards and band estimates; no individual-level data) |
 
 `results/` holds the runs reported in the manuscript, so `python make_tables.py` rebuilds every table and figure
-without rerunning the experiments.
+without rerunning the experiments. The `cards["RiskCard"]` entries in `results/main/*.json` come from the first
+definition of the risk card, which ranked in the opposite direction; `fix_riskcard.py` recomputed the RiskCard metrics
+in `results/main` but not these stored cards, which no table uses. The RiskCard cards of the final definition are in
+`results/riskaug/*.json`.
 
 ## Data
 
@@ -94,6 +104,7 @@ python run_coverage.py --reps 100 --n 20000
 python run_coverage.py --reps 100 --n 5000
 python run_extra.py --mode sens
 python run_extra.py --mode stab
+python run_revision.py
 
 # 3. Tables, figures and quoted numbers -> outputs/
 python make_tables.py

@@ -1,0 +1,27 @@
+{
+ "data": "semi-smooth",
+ "rep": 4,
+ "cards": {
+  "BSC-DR+Risk": {
+   "recency>=10": -2,
+   "history>=50.71": 3,
+   "womens": 2,
+   "channel=Multichannel": 2,
+   "risk score>=-3": 2
+  },
+  "BSC-Qini+Risk": {
+   "recency>=2": 2,
+   "history>=50.71": 3,
+   "womens": 3,
+   "channel=Multichannel": 3,
+   "risk score": 1
+  },
+  "RiskCard": {
+   "recency>=4": -3,
+   "history>=211.4": 3,
+   "womens": -1,
+   "zip_code=Rural": 1,
+   "channel=Multichannel": -2
+  }
+ }
+}

@@ -1,0 +1,27 @@
+{
+ "data": "semi-sparse",
+ "rep": 7,
+ "cards": {
+  "BSC-DR+Risk": {
+   "recency>=2": -2,
+   "history>=377.7": 1,
+   "mens": -2,
+   "channel=Web": 1,
+   "risk score>=0": -1
+  },
+  "BSC-Qini+Risk": {
+   "recency>=2": -3,
+   "history>=116.4": -1,
+   "womens": 3,
+   "channel=Phone": -1,
+   "risk score>=0": -1
+  },
+  "RiskCard": {
+   "recency>=4": -3,
+   "history>=116.4": 3,
+   "mens": 1,
+   "zip_code=Surburban": -2,
+   "newbie": -1
+  }
+ }
+}

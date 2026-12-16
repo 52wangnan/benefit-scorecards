@@ -1,0 +1,26 @@
+{
+ "data": "twins",
+ "rep": 5,
+ "cards": {
+  "BSC-DR+Risk": {
+   "mrace=9": 3,
+   "frace=9.0": -3,
+   "hemo": 3,
+   "crace=4": 1
+  },
+  "BSC-Qini+Risk": {
+   "mager8>=5": 1,
+   "meduc6>=2": -3,
+   "birmon>=5": -1,
+   "dfageq>=1": 1,
+   "brstate_reg=6": -3
+  },
+  "RiskCard": {
+   "frace=8.0": -1,
+   "gestat10>=3": -3,
+   "lung": 1,
+   "hydra": 1,
+   "incervix": 1
+  }
+ }
+}

@@ -1,0 +1,49 @@
+{
+ "data": "twins",
+ "rep": 4,
+ "cards": {
+  "BSC-DR": {
+   "mrace=6": -1,
+   "orfath=3.0": -1,
+   "lung": -1,
+   "hemo": 3,
+   "crace=9": 1
+  },
+  "BSC-Qini": {
+   "mager8>=5": 1,
+   "ormoth=1.0": 3,
+   "dmar": 1,
+   "hydra": 3,
+   "brstate_reg=6": -3
+  },
+  "IntCard-RoundLasso": {
+   "mager8>=5": 2,
+   "crace=2": -2,
+   "brstate_reg=6": -3,
+   "mplbir_reg>=6": -1
+  },
+  "RiskCard": {
+   "pldel=1.0": -1,
+   "gestat10>=3": -3,
+   "gestat10>=4": -1,
+   "hydra": 2,
+   "incervix": 1
+  }
+ },
+ "table": [
+  {
+   "lo": -1,
+   "hi": 3,
+   "n": 3994,
+   "share": 1.0,
+   "est": 0.032825382056683,
+   "se": 0.01164082490251252,
+   "lcl": 0.010009784497421473,
+   "ucl": 0.055640979615944525,
+   "iso": 0.032825382056683,
+   "true": 0.028793189784677015,
+   "covered": 1
+  }
+ ],
+ "phi_sec": 2.8949778079986572
+}

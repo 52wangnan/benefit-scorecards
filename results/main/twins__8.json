@@ -1,0 +1,49 @@
+{
+ "data": "twins",
+ "rep": 8,
+ "cards": {
+  "BSC-DR": {
+   "birattnd=4.0": -3,
+   "mrace=9": -3,
+   "orfath=3.0": 1,
+   "frace=9.0": 2,
+   "pre4000": 1
+  },
+  "BSC-Qini": {
+   "gestat10>=4": -2,
+   "diabetes": -3,
+   "feduc6>=3": -3,
+   "brstate_reg=5": -3,
+   "stoccfipb_reg>=4": -1
+  },
+  "IntCard-RoundLasso": {
+   "dmar": -2,
+   "gestat10>=4": -3,
+   "stoccfipb_reg>=3": -3,
+   "stoccfipb_reg>=4": -3
+  },
+  "RiskCard": {
+   "orfath=3.0": 1,
+   "gestat10>=3": -3,
+   "hydra": 1,
+   "incervix": 1,
+   "pre4000": 1
+  }
+ },
+ "table": [
+  {
+   "lo": -3,
+   "hi": 2,
+   "n": 3994,
+   "share": 1.0,
+   "est": 0.012700096024114656,
+   "se": 0.01093964004913712,
+   "lcl": -0.008741204476026086,
+   "ucl": 0.034141396524255394,
+   "iso": 0.012700096024114656,
+   "true": 0.026790185277916875,
+   "covered": 1
+  }
+ ],
+ "phi_sec": 9.298430681228638
+}

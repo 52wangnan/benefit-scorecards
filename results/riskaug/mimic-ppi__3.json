@@ -1,0 +1,27 @@
+{
+ "data": "mimic-ppi",
+ "rep": 3,
+ "cards": {
+  "BSC-DR+Risk": {
+   "heart_rate_mean>=85.29": 1,
+   "resp_rate_mean>=18.5": -1,
+   "spo2_mean>=100": 1,
+   "married": 1,
+   "prior_cancer": 3
+  },
+  "BSC-Qini+Risk": {
+   "platelets_min>=248": -1,
+   "heart_rate_mean>=85.29": 1,
+   "spo2_mean>=100": 2,
+   "unit_ccu": 2,
+   "prior_cancer": 3
+  },
+  "RiskCard": {
+   "age>=78": 2,
+   "lactate_max>=3.7": 1,
+   "albumin_recent>=3.3": -1,
+   "bun_max>=31": 2,
+   "unit_cvicu": -3
+  }
+ }
+}

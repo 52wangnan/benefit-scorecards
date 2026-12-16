@@ -1,0 +1,26 @@
+{
+ "data": "semi-smooth",
+ "rep": 1,
+ "cards": {
+  "BSC-DR+Risk": {
+   "recency>=7": -2,
+   "history>=50.8": 3,
+   "mens": -1,
+   "channel=Multichannel": 1,
+   "risk score>=1": 1
+  },
+  "BSC-Qini+Risk": {
+   "recency>=7": -3,
+   "history>=50.8": 3,
+   "mens": -1,
+   "channel=Multichannel": 3,
+   "risk score>=1": 2
+  },
+  "RiskCard": {
+   "recency>=4": -2,
+   "history>=209.1": 2,
+   "zip_code=Urban": 1,
+   "channel=Multichannel": -1
+  }
+ }
+}

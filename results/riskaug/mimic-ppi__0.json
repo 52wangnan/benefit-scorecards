@@ -1,0 +1,27 @@
+{
+ "data": "mimic-ppi",
+ "rep": 0,
+ "cards": {
+  "BSC-DR+Risk": {
+   "heart_rate_mean>=85.29": 2,
+   "prior_liver": -3,
+   "prior_betablocker": 3,
+   "prior_loop_diuretic": -2,
+   "risk score>=2": 1
+  },
+  "BSC-Qini+Risk": {
+   "weight>=65": -1,
+   "heart_rate_mean>=85.29": 1,
+   "temperature_mean>=36.21": 1,
+   "spo2_mean>=100": 1,
+   "prior_betablocker": 1
+  },
+  "RiskCard": {
+   "age>=78": 2,
+   "albumin_recent>=3.3": -2,
+   "bun_max>=20": 2,
+   "resp_rate_mean>=21.5": 2,
+   "unit_cvicu": -3
+  }
+ }
+}

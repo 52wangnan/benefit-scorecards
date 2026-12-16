@@ -1,0 +1,27 @@
+{
+ "data": "semi-smooth",
+ "rep": 6,
+ "cards": {
+  "BSC-DR+Risk": {
+   "recency>=2": -2,
+   "history>=115.2": 3,
+   "womens": 2,
+   "newbie": 1,
+   "channel=Multichannel": -1
+  },
+  "BSC-Qini+Risk": {
+   "recency>=2": -2,
+   "history>=115.2": 3,
+   "womens": 1,
+   "newbie": 1,
+   "risk score>=-1": -1
+  },
+  "RiskCard": {
+   "recency>=7": -2,
+   "history>=50.07": 1,
+   "mens": 1,
+   "newbie": -1,
+   "channel=Multichannel": 1
+  }
+ }
+}

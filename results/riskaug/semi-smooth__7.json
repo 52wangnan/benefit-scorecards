@@ -1,0 +1,27 @@
+{
+ "data": "semi-smooth",
+ "rep": 7,
+ "cards": {
+  "BSC-DR+Risk": {
+   "recency>=7": -2,
+   "history>=377.7": 3,
+   "mens": -2,
+   "channel=Multichannel": 1,
+   "risk score>=0": -1
+  },
+  "BSC-Qini+Risk": {
+   "recency>=7": -2,
+   "history>=377.7": 3,
+   "mens": -2,
+   "channel=Multichannel": 3,
+   "risk score>=0": -1
+  },
+  "RiskCard": {
+   "recency>=4": -3,
+   "history>=116.4": 3,
+   "mens": 1,
+   "zip_code=Surburban": -2,
+   "newbie": -1
+  }
+ }
+}

@@ -1,0 +1,27 @@
+{
+ "data": "twins",
+ "rep": 8,
+ "cards": {
+  "BSC-DR+Risk": {
+   "birattnd=4.0": -3,
+   "mrace=9": -3,
+   "orfath=3.0": 1,
+   "frace=9.0": 2,
+   "pre4000": 1
+  },
+  "BSC-Qini+Risk": {
+   "gestat10>=4": -2,
+   "diabetes": -3,
+   "feduc6>=3": -3,
+   "brstate_reg=5": -3,
+   "stoccfipb_reg>=4": -1
+  },
+  "RiskCard": {
+   "orfath=3.0": 1,
+   "gestat10>=3": -3,
+   "hydra": 1,
+   "incervix": 1,
+   "pre4000": 1
+  }
+ }
+}

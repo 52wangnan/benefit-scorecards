@@ -1,0 +1,27 @@
+{
+ "data": "twins",
+ "rep": 9,
+ "cards": {
+  "BSC-DR+Risk": {
+   "gestat10>=3": 3,
+   "csex": 1,
+   "rh": 3,
+   "brstate_reg=4": 1,
+   "risk score": 1
+  },
+  "BSC-Qini+Risk": {
+   "ormoth=2.0": -3,
+   "csex": 1,
+   "uterine": -2,
+   "crace=1": 1,
+   "brstate_reg=4": 2
+  },
+  "RiskCard": {
+   "frace=8.0": -1,
+   "gestat10>=3": -3,
+   "hydra": 1,
+   "incervix": 1,
+   "pre4000": 2
+  }
+ }
+}

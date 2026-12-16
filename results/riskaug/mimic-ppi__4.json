@@ -1,0 +1,27 @@
+{
+ "data": "mimic-ppi",
+ "rep": 4,
+ "cards": {
+  "BSC-DR+Risk": {
+   "bicarbonate_min>=19": 2,
+   "heart_rate_mean>=97.43": 2,
+   "temperature_mean>=37.14": -2,
+   "invasive_vent_base": 3,
+   "unit_cvicu": -3
+  },
+  "BSC-Qini+Risk": {
+   "weight>=76": -1,
+   "resp_rate_mean>=16.91": -2,
+   "unit_sicu": -2,
+   "unit_cvicu": -3,
+   "unit_tsicu": -2
+  },
+  "RiskCard": {
+   "age>=78": 2,
+   "bun_max>=31": 2,
+   "resp_rate_mean>=21.5": 2,
+   "unit_cvicu": -3,
+   "ins_medicare": 1
+  }
+ }
+}

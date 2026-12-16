@@ -1,0 +1,27 @@
+{
+ "data": "hillstrom-m",
+ "rep": 0,
+ "cards": {
+  "BSC-DR+Risk": {
+   "recency>=4": -1,
+   "mens": 2,
+   "womens": 3,
+   "zip_code=Rural": -1,
+   "risk score>=-1": 1
+  },
+  "BSC-Qini+Risk": {
+   "history>=210.1": -1,
+   "mens": 2,
+   "womens": 3,
+   "zip_code=Rural": -1,
+   "risk score>=-1": 2
+  },
+  "RiskCard": {
+   "recency>=7": -2,
+   "history>=210.1": 2,
+   "zip_code=Rural": 3,
+   "newbie": -3,
+   "channel=Web": 1
+  }
+ }
+}

@@ -1,0 +1,26 @@
+{
+ "data": "semi-inter",
+ "rep": 8,
+ "cards": {
+  "BSC-DR+Risk": {
+   "recency>=7": -2,
+   "history>=52.06": -3,
+   "womens": 3,
+   "zip_code=Urban": 2,
+   "newbie": -2
+  },
+  "BSC-Qini+Risk": {
+   "recency>=7": -2,
+   "history>=52.06": -3,
+   "womens": 3,
+   "zip_code=Urban": 2,
+   "channel=Web": -1
+  },
+  "RiskCard": {
+   "recency>=4": -3,
+   "history>=117.4": 2,
+   "zip_code=Rural": 1,
+   "channel=Multichannel": -1
+  }
+ }
+}

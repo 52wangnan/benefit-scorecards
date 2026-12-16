@@ -1,0 +1,27 @@
+{
+ "data": "mimic-ppi",
+ "rep": 1,
+ "cards": {
+  "BSC-DR+Risk": {
+   "platelets_min>=113": 3,
+   "unit_cvicu": -3,
+   "unit_tsicu": -3,
+   "married": 3,
+   "prior_ppi": 3
+  },
+  "BSC-Qini+Risk": {
+   "age>=78": -3,
+   "weight>=86": -2,
+   "temperature_mean>=36.21": 3,
+   "married": 3,
+   "risk score": 1
+  },
+  "RiskCard": {
+   "age>=78": 2,
+   "bun_max>=31": 2,
+   "resp_rate_mean>=18.5": 1,
+   "temperature_mean>=36.73": -1,
+   "unit_cvicu": -3
+  }
+ }
+}
